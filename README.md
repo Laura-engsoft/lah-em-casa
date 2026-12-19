@@ -121,4 +121,15 @@ npm run preview
 O projeto está hospedado na Netlify, com deploy automatizado e utilização de Netlify Functions para a integração com o Pinterest.
 
 **Site:** https://lahemcasa.com.br
+## 🎥 Demonstração
+
+https://github.com/user-attachments/assets/d3a7b460-e0a4-43bc-99ae-bd918175e7af
+
+
+
+
+
+
+
+
 
