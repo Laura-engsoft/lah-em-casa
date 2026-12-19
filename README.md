@@ -122,6 +122,3 @@ O projeto está hospedado na Netlify, com deploy automatizado e utilização de 
 
 **Site:** https://lahemcasa.com.br
 
----
-
-Desenvolvido com carinho para a **Lah em Casa**. 💗
