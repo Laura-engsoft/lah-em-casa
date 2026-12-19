@@ -1,2 +1,2 @@
 # lah-em-casa
-Official website for Lah em Casa, a nail design business. Features service presentation, nail care and safety information, inspiration galleries powered by Pinterest API, and customer contact and booking options.
+Site institucional Lah em Casa, desenvolvido para apresentar a marca e seus serviços de nail design a domicílio, compartilhar inspirações, destacar cuidados e biossegurança e facilitar o contato e agendamento de atendimentos.
