@@ -1,5 +1,5 @@
 
-# Lah em Casa 💅
+# Lah em Casa 🗝️
 
 Site institucional do **Lah em Casa**, uma marca de nail design que oferece atendimento personalizado no conforto da casa das clientes.
 
